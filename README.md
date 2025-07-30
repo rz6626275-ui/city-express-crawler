@@ -23,12 +23,15 @@ City Express/
 │   ├── __init__.py           # 包初始化文件
 │   └── web_crawler.py        # 核心爬虫逻辑
 ├── output/                   # 数据输出目录 (自动生成)
-│   └── 202507/
+│   ├── 2023/
+│   ├── 2024/
+│   └── 2025XX/               # 按年月组织的文件夹
 ├── logs/                     # 日志文件目录 (自动生成)
 │   └── crawler.log
 ├── .env.example              # 环境变量配置示例文件
 ├── .gitignore                # Git忽略文件
 ├── main.py                   # 主程序入口
+├── read_urls.py              # URL列表读取工具
 ├── requirements.txt          # 项目依赖
 └── README.md                 # 项目说明文档
 ```
@@ -57,6 +60,10 @@ pip install -r requirements.txt
     python main.py
     ```
 4.  **查看结果**: 爬取的内容将保存在 `output` 目录下，日志信息保存在 `logs/crawler.log` 中。
+5.  **查看URL列表**: 可以使用辅助工具查看当前配置的URL列表。
+    ```bash
+    python read_urls.py
+    ```
 
 ## ⚙️ 配置说明
 
@@ -104,8 +111,7 @@ pip install -r requirements.txt
 已从项目中清理以下冗余文件：
 - `.DS_Store` 文件：macOS系统生成的隐藏文件
 - `__pycache__` 目录：Python运行时生成的缓存目录
-- `.codebuddy` 目录：IDE生成的配置目录
 
 ---
 
-**最后更新**: 2025年7月26日
+**最后更新**: 2025年7月30日
