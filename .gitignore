@@ -118,10 +118,11 @@ Desktop.ini
 
 # 项目特定
 config/crawler.log*
-output/cache/
+output/
 *.md
 !README.md
 !optimization_plan.md
+logs/
 
 # 临时文件
 *.tmp
